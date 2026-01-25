@@ -77,6 +77,10 @@ const videoData = [
         iframe:`<iframe width="783" height="458" src="https://www.youtube.com/embed/b_yDzgq5Gas?list=RDjeeAt7tCkY4" title="bhajan श्री ठाकुर बांके बिहारी भजन। वृंदावन  हरे,हरे रामा रामा,हरे कृष्णा,#vrindavan#video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
         category:"bhajan"
     },
+    {
+        iframe:`<iframe width="907" height="380" src="https://www.youtube.com/embed/JqZ7Owwt2Cw?list=RDJqZ7Owwt2Cw" title="Kafle [काफ्ले] Movie Song [ऊनको स्वीटर] Jhuma Limbu | Sujan Chapagain | In Cinemas Baisakh 26/May 09" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category:"music"
+    },
     // Template Format
     {
         iframe:``,
