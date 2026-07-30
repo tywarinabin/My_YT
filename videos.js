@@ -58,33 +58,37 @@ const videoData = [
         category: "entertainment"
     },
     {
-        iframe:`<iframe width="862" height="485" src="https://www.youtube.com/embed/GBu54m0cEvg" title="Sushant KC - Aama" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
-        category:"music"
-    },
-     {
-        iframe:`<iframe width="1422" height="889" src="https://www.youtube.com/embed/MuVrsDfgwI0" title="Shreeman Narayan Narayan Hari Hari - Dhun" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
-        category:"bhajan"
+        iframe: `<iframe width="862" height="485" src="https://www.youtube.com/embed/GBu54m0cEvg" title="Sushant KC - Aama" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "music"
     },
     {
-        iframe:`<iframe width="862" height="485" src="https://www.youtube.com/embed/mpQfVNcLHGA" title="The Essential Guide to Load Balancing Strategies and Techniques" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
-        category:"education"
+        iframe: `<iframe width="1422" height="889" src="https://www.youtube.com/embed/MuVrsDfgwI0" title="Shreeman Narayan Narayan Hari Hari - Dhun" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "bhajan"
     },
     {
-        iframe:`<iframe width="791" height="445" src="https://www.youtube.com/embed/tRScKDcYxlk?list=RDOnb6_bRJ0Bw" title="Jaikal Mahakal - Full Video | Goodbye | Amitabh Bachchan, Rashmika Mandanna| Amit Trivedi, Swanand K" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
-        category:"bhajan"
+        iframe: `<iframe width="862" height="485" src="https://www.youtube.com/embed/mpQfVNcLHGA" title="The Essential Guide to Load Balancing Strategies and Techniques" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "education"
     },
     {
-        iframe:`<iframe width="783" height="458" src="https://www.youtube.com/embed/b_yDzgq5Gas?list=RDjeeAt7tCkY4" title="bhajan श्री ठाकुर बांके बिहारी भजन। वृंदावन  हरे,हरे रामा रामा,हरे कृष्णा,#vrindavan#video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
-        category:"bhajan"
+        iframe: `<iframe width="791" height="445" src="https://www.youtube.com/embed/tRScKDcYxlk?list=RDOnb6_bRJ0Bw" title="Jaikal Mahakal - Full Video | Goodbye | Amitabh Bachchan, Rashmika Mandanna| Amit Trivedi, Swanand K" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "bhajan"
     },
     {
-        iframe:`<iframe width="907" height="380" src="https://www.youtube.com/embed/JqZ7Owwt2Cw?list=RDJqZ7Owwt2Cw" title="Kafle [काफ्ले] Movie Song [ऊनको स्वीटर] Jhuma Limbu | Sujan Chapagain | In Cinemas Baisakh 26/May 09" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
-        category:"music"
+        iframe: `<iframe width="783" height="458" src="https://www.youtube.com/embed/b_yDzgq5Gas?list=RDjeeAt7tCkY4" title="bhajan श्री ठाकुर बांके बिहारी भजन। वृंदावन  हरे,हरे रामा रामा,हरे कृष्णा,#vrindavan#video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "bhajan"
+    },
+    {
+        iframe: `<iframe width="907" height="380" src="https://www.youtube.com/embed/JqZ7Owwt2Cw?list=RDJqZ7Owwt2Cw" title="Kafle [काफ्ले] Movie Song [ऊनको स्वीटर] Jhuma Limbu | Sujan Chapagain | In Cinemas Baisakh 26/May 09" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "music"
+    },
+    {
+        iframe: `<iframe width="1018" height="572" src="https://www.youtube.com/embed/S6UiK9YD0mE" title="Shri Krishan Govind Hare Murari || Bhajan by Jagjit Singh || Audio Song ||" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "bhajan"
     },
     // Template Format
     {
-        iframe:``,
-        category:""
+        iframe: ``,
+        category: ""
     },
-    
+
 ];

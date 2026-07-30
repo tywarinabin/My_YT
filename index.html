@@ -4,52 +4,123 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>YouTube Playlist Gallery</title>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Tailwind CSS v3 Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        glass: {
+                            card: 'rgba(6, 78, 59, 0.15)', // Emerald-900 at 15% opacity
+                            border: 'rgba(245, 158, 11, 0.2)', // Amber-500 at 20% opacity
+                            input: 'rgba(6, 78, 59, 0.25)',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['DM Sans', 'sans-serif'],
+                    },
+                    animation: {
+                        'blob': 'blob 12s infinite alternate',
+                        'pulse-glow': 'pulse-glow 3s infinite',
+                    },
+                    keyframes: {
+                        blob: {
+                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                            '50%': { transform: 'translate(40px, -60px) scale(1.15)' },
+                            '100%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                        },
+                        'pulse-glow': {
+                            '0%, 100%': { opacity: 0.3, transform: 'scale(1)' },
+                            '50%': { opacity: 0.6, transform: 'scale(1.05)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Custom Style overrides and custom glass styles -->
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <div class="container">
+<body class="bg-gradient-to-br from-[#021c15] via-[#022c22] to-[#041d17] text-gray-200 font-sans min-h-screen relative overflow-x-hidden selection:bg-amber-500 selection:text-emerald-950">
 
-        <div class="filter-buttons">
-            <button class="filter-btn active" data-filter="all">
-                <i class="fas fa-globe"></i>
-                All
-            </button>
-            <button class="filter-btn" data-filter="music">
-                <i class="fas fa-music"></i>
-                Music
-            </button>
-            <button class="filter-btn" data-filter="bhajan">
-                <i class="fas fa-pray"></i>
-                Bhajan
-            </button>
-            <button class="filter-btn" data-filter="sports">
-                <i class="fas fa-football-ball"></i>
-                Sports
-            </button>
-            <button class="filter-btn" data-filter="entertainment">
-                <i class="fas fa-film"></i>
-                Entertainment
-            </button>
-            <button class="filter-btn" data-filter="education">
-                <i class="fas fa-graduation-cap"></i>
-                Education
-            </button>
-        </div>
-
-        <div class="video-grid" id="videoContainer">
-            <!-- Videos will be loaded from videos.js -->
-        </div>
-
-        <div class="social-icons">
-            <a href="#"><i class="fab fa-youtube"></i></a>
-            <a href="#"><i class="fab fa-facebook"></i></a>
-            <a href="#"><i class="fab fa-instagram"></i></a>
-            <a href="#"><i class="fab fa-twitter"></i></a>
-        </div>
+    <!-- Ambient Floating Background Blobs -->
+    <div class="fixed inset-0 overflow-hidden pointer-events-none z-0">
+        <div class="absolute w-[500px] h-[500px] rounded-full bg-emerald-500/10 blur-[120px] -top-48 -left-48 animate-blob"></div>
+        <div class="absolute w-[600px] h-[600px] rounded-full bg-amber-500/10 blur-[140px] -bottom-48 -right-48 animate-blob" style="animation-delay: 3s;"></div>
+        <div class="absolute w-[450px] h-[450px] rounded-full bg-emerald-400/5 blur-[100px] top-1/3 left-1/4 animate-blob" style="animation-delay: 6s;"></div>
     </div>
 
+    <div class="container mx-auto px-4 py-8 relative z-10 max-w-7xl">
+        <!-- Premium Header -->
+        <header class="text-center mb-12 relative">
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-950/40 border border-emerald-500/20 backdrop-blur-md mb-4 text-xs font-semibold uppercase tracking-wider text-amber-500">
+                <span class="flex h-2 w-2 relative">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-2 w-2 bg-amber-500"></span>
+                </span>
+                Curated Video hub
+            </div>
+            <h1 class="text-4xl md:text-6xl font-bold tracking-tight mb-4 bg-clip-text text-transparent bg-gradient-to-r from-emerald-400 via-amber-300 to-amber-500 drop-shadow-md">
+                YouTube Playlist Gallery
+            </h1>
+            <p class="text-sm md:text-base text-emerald-300/70 max-w-xl mx-auto font-light">
+                Discover, filter, and stream premium content organized into clean curated categories.
+            </p>
+        </header>
+
+        <!-- Filter Buttons Container -->
+        <div class="flex justify-center flex-wrap gap-3 mb-12" id="filterContainer">
+            <button class="filter-btn active group" data-filter="all">
+                <i class="fas fa-globe text-emerald-400 group-hover:text-amber-400 transition-colors"></i>
+                <span>All</span>
+            </button>
+            <button class="filter-btn group" data-filter="music">
+                <i class="fas fa-music text-emerald-400 group-hover:text-amber-400 transition-colors"></i>
+                <span>Music</span>
+            </button>
+            <button class="filter-btn group" data-filter="bhajan">
+                <i class="fas fa-pray text-emerald-400 group-hover:text-amber-400 transition-colors"></i>
+                <span>Bhajan</span>
+            </button>
+            <button class="filter-btn group" data-filter="sports">
+                <i class="fas fa-football-ball text-emerald-400 group-hover:text-amber-400 transition-colors"></i>
+                <span>Sports</span>
+            </button>
+            <button class="filter-btn group" data-filter="entertainment">
+                <i class="fas fa-film text-emerald-400 group-hover:text-amber-400 transition-colors"></i>
+                <span>Entertainment</span>
+            </button>
+            <button class="filter-btn group" data-filter="education">
+                <i class="fas fa-graduation-cap text-emerald-400 group-hover:text-amber-400 transition-colors"></i>
+                <span>Education</span>
+            </button>
+        </div>
+
+        <!-- Video Grid -->
+        <main class="video-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16" id="videoContainer">
+            <!-- Videos dynamically loaded by script.js -->
+        </main>
+
+        <!-- Social Icons Footer -->
+        <footer class="flex flex-col items-center gap-6 pt-8 border-t border-emerald-500/10">
+            <div class="social-icons flex justify-center gap-4">
+                <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube text-lg"></i></a>
+                <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f text-lg"></i></a>
+                <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram text-lg"></i></a>
+                <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter text-lg"></i></a>
+            </div>
+            <p class="text-xs text-emerald-500/50">
+                &copy; 2026 Premium Video Gallery. Built with Glassmorphism & Tailwind CSS.
+            </p>
+        </footer>
+    </div>
+
+    <!-- Core Scripts -->
     <script src="videos.js"></script>
     <script src="script.js"></script>
 </body>
