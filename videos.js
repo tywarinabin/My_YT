@@ -85,6 +85,9 @@ const videoData = [
         iframe: `<iframe width="1018" height="572" src="https://www.youtube.com/embed/S6UiK9YD0mE" title="Shri Krishan Govind Hare Murari || Bhajan by Jagjit Singh || Audio Song ||" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
         category: "bhajan"
     },
+    {   iframe: `<iframe width="976" height="549" src="https://www.youtube.com/embed/ZsXCkEbtznk" title="Sujan Chapagain | Gajale Sunchari [ गाजले सुनचरी ] ArtMandu | Travel Song | Feat. Sampada &amp; Samishan" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "music"
+    },
     // Template Format
     {
         iframe: ``,
