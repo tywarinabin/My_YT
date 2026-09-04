@@ -88,6 +88,10 @@ const videoData = [
     {   iframe: `<iframe width="976" height="549" src="https://www.youtube.com/embed/ZsXCkEbtznk" title="Sujan Chapagain | Gajale Sunchari [ गाजले सुनचरी ] ArtMandu | Travel Song | Feat. Sampada &amp; Samishan" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
         category: "music"
     },
+    {   iframe: `<iframe width="1018" height="572" src="https://www.youtube.com/embed/0_sZlZn8aLY" title="Timro Pratiksa - Shallum Lama [To Mini][Official Video]" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "music"
+    },
+    <iframe width="1018" height="572" src="https://www.youtube.com/embed/0_sZlZn8aLY" title="Timro Pratiksa - Shallum Lama [To Mini][Official Video]" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
     // Template Format
     {
         iframe: ``,
