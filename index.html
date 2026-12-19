@@ -16,27 +16,27 @@
                 extend: {
                     colors: {
                         glass: {
-                            card: 'rgba(6, 78, 59, 0.15)', // Emerald-900 at 15% opacity
-                            border: 'rgba(245, 158, 11, 0.2)', // Amber-500 at 20% opacity
-                            input: 'rgba(6, 78, 59, 0.25)',
+                            card: 'rgba(126, 34, 206, 0.2)',
+                            border: 'rgba(251, 113, 133, 0.28)',
+                            input: 'rgba(159, 18, 57, 0.25)',
                         }
                     },
                     fontFamily: {
                         sans: ['DM Sans', 'sans-serif'],
                     },
                     animation: {
-                        'blob': 'blob 12s infinite alternate',
+                        'blob': 'blob 14s ease-in-out infinite alternate',
                         'pulse-glow': 'pulse-glow 3s infinite',
                     },
                     keyframes: {
                         blob: {
-                            '0%': { transform: 'translate(0px, 0px) scale(1)' },
-                            '50%': { transform: 'translate(40px, -60px) scale(1.15)' },
-                            '100%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                            '0%': { transform: 'translate(0px, 0px) scale(1)', borderRadius: '42% 58% 70% 30% / 45% 45% 55% 55%' },
+                            '50%': { transform: 'translate(45px, -55px) scale(1.18)', borderRadius: '60% 40% 30% 70% / 55% 30% 70% 45%' },
+                            '100%': { transform: 'translate(-25px, 25px) scale(0.92)', borderRadius: '35% 65% 55% 45% / 40% 60% 40% 60%' },
                         },
                         'pulse-glow': {
-                            '0%, 100%': { opacity: 0.3, transform: 'scale(1)' },
-                            '50%': { opacity: 0.6, transform: 'scale(1.05)' },
+                            '0%, 100%': { opacity: 0.35, transform: 'scale(1)' },
+                            '50%': { opacity: 0.7, transform: 'scale(1.06)' },
                         }
                     }
                 }
@@ -46,80 +46,110 @@
     <!-- Custom Style overrides and custom glass styles -->
     <link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-gradient-to-br from-[#021c15] via-[#022c22] to-[#041d17] text-gray-200 font-sans min-h-screen relative overflow-x-hidden selection:bg-amber-500 selection:text-emerald-950">
+<body class="bg-gradient-to-br from-[#240b36] via-[#3b0d3c] to-[#1e0b30] text-purple-50 font-sans min-h-screen relative overflow-x-hidden selection:bg-rose-500 selection:text-white">
 
-    <!-- Ambient Floating Background Blobs -->
+    <!-- Ambient Floating Liquid Background Blobs -->
     <div class="fixed inset-0 overflow-hidden pointer-events-none z-0">
-        <div class="absolute w-[500px] h-[500px] rounded-full bg-emerald-500/10 blur-[120px] -top-48 -left-48 animate-blob"></div>
-        <div class="absolute w-[600px] h-[600px] rounded-full bg-amber-500/10 blur-[140px] -bottom-48 -right-48 animate-blob" style="animation-delay: 3s;"></div>
-        <div class="absolute w-[450px] h-[450px] rounded-full bg-emerald-400/5 blur-[100px] top-1/3 left-1/4 animate-blob" style="animation-delay: 6s;"></div>
+        <div class="liquid-blob absolute w-[540px] h-[540px] bg-purple-500/25 blur-[125px] -top-48 -left-48 animate-blob"></div>
+        <div class="liquid-blob absolute w-[620px] h-[620px] bg-rose-500/25 blur-[140px] -bottom-48 -right-48 animate-blob" style="animation-delay: 3.5s;"></div>
+        <div class="liquid-blob absolute w-[480px] h-[480px] bg-red-500/20 blur-[115px] top-1/3 left-1/4 animate-blob" style="animation-delay: 7s;"></div>
     </div>
 
-    <div class="container mx-auto px-4 py-8 relative z-10 max-w-7xl">
-        <!-- Premium Header -->
-        <header class="text-center mb-12 relative">
-            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-emerald-950/40 border border-emerald-500/20 backdrop-blur-md mb-4 text-xs font-semibold uppercase tracking-wider text-amber-500">
-                <span class="flex h-2 w-2 relative">
-                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-amber-400 opacity-75"></span>
-                    <span class="relative inline-flex rounded-full h-2 w-2 bg-amber-500"></span>
+    <div class="container mx-auto px-3 py-4 sm:px-4 sm:py-6 relative z-10 max-w-7xl">
+        <!-- Compact Mobile-First Header -->
+        <header class="text-center mb-5 sm:mb-8 relative">
+            <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-purple-900/45 border border-rose-300/30 backdrop-blur-xl mb-2 text-[10px] font-semibold uppercase tracking-wider text-rose-200 shadow-[0_0_16px_rgba(244,63,94,0.2)]">
+                <span class="flex h-1.5 w-1.5 relative">
+                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-rose-400 opacity-75"></span>
+                    <span class="relative inline-flex rounded-full h-1.5 w-1.5 bg-rose-400"></span>
                 </span>
-                Curated Video hub
+                Curated Liquid Hub
             </div>
-            <h1 class="text-4xl md:text-6xl font-bold tracking-tight mb-4 bg-clip-text text-transparent bg-gradient-to-r from-emerald-400 via-amber-300 to-amber-500 drop-shadow-md">
+            <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight mb-1.5 bg-clip-text text-transparent bg-gradient-to-r from-rose-300 via-fuchsia-200 to-purple-300 drop-shadow-md">
                 YouTube Playlist Gallery
             </h1>
-            <p class="text-sm md:text-base text-emerald-300/70 max-w-xl mx-auto font-light">
-                Discover, filter, and stream premium content organized into clean curated categories.
+            <p class="text-xs sm:text-sm text-purple-100/75 max-w-md mx-auto font-light">
+                Discover, filter, and stream curated music with seamless auto-play next.
             </p>
         </header>
 
         <!-- Filter Buttons Container -->
-        <div class="flex justify-center flex-wrap gap-3 mb-12" id="filterContainer">
+        <div class="flex justify-center flex-wrap gap-2 mb-4 sm:mb-6" id="filterContainer">
             <button class="filter-btn active group" data-filter="all">
-                <i class="fas fa-globe text-emerald-400 group-hover:text-amber-400 transition-colors"></i>
+                <i class="fas fa-globe text-purple-200 group-hover:text-rose-300 transition-colors"></i>
                 <span>All</span>
             </button>
             <button class="filter-btn group" data-filter="music">
-                <i class="fas fa-music text-emerald-400 group-hover:text-amber-400 transition-colors"></i>
+                <i class="fas fa-music text-purple-200 group-hover:text-rose-300 transition-colors"></i>
                 <span>Music</span>
             </button>
             <button class="filter-btn group" data-filter="bhajan">
-                <i class="fas fa-pray text-emerald-400 group-hover:text-amber-400 transition-colors"></i>
+                <i class="fas fa-pray text-purple-200 group-hover:text-rose-300 transition-colors"></i>
                 <span>Bhajan</span>
             </button>
             <button class="filter-btn group" data-filter="sports">
-                <i class="fas fa-football-ball text-emerald-400 group-hover:text-amber-400 transition-colors"></i>
+                <i class="fas fa-football-ball text-purple-200 group-hover:text-rose-300 transition-colors"></i>
                 <span>Sports</span>
             </button>
             <button class="filter-btn group" data-filter="entertainment">
-                <i class="fas fa-film text-emerald-400 group-hover:text-amber-400 transition-colors"></i>
+                <i class="fas fa-film text-purple-200 group-hover:text-rose-300 transition-colors"></i>
                 <span>Entertainment</span>
             </button>
             <button class="filter-btn group" data-filter="education">
-                <i class="fas fa-graduation-cap text-emerald-400 group-hover:text-amber-400 transition-colors"></i>
+                <i class="fas fa-graduation-cap text-purple-200 group-hover:text-rose-300 transition-colors"></i>
                 <span>Education</span>
             </button>
         </div>
 
-        <!-- Video Grid -->
-        <main class="video-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16" id="videoContainer">
+        <!-- Playback & Auto-Play Control Bar -->
+        <div class="flex flex-wrap items-center justify-between gap-2.5 mb-6 px-3.5 py-2.5 sm:px-5 sm:py-3 rounded-2xl liquid-panel max-w-4xl mx-auto">
+            <div class="flex items-center gap-2.5 min-w-0 flex-1">
+                <span class="flex items-center justify-center w-8 h-8 rounded-xl bg-gradient-to-br from-purple-500/30 to-rose-500/30 border border-rose-300/35 text-rose-200 shrink-0 text-xs">
+                    <i class="fas fa-compact-disc" id="nowPlayingIcon"></i>
+                </span>
+                <div class="min-w-0">
+                    <div class="text-[10px] uppercase tracking-wider text-rose-200/70 font-semibold">Now Playing</div>
+                    <div class="text-xs sm:text-sm font-medium text-purple-50 truncate" id="nowPlayingTitle">Select any song to start</div>
+                </div>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+                <button type="button" id="prevBtn" class="control-pill" title="Previous">
+                    <i class="fas fa-backward-step"></i>
+                </button>
+                <button type="button" id="playPauseBtn" class="control-pill" title="Play">
+                    <i class="fas fa-play" id="playPauseIcon"></i>
+                </button>
+                <button type="button" id="nextBtn" class="control-pill" title="Next">
+                    <i class="fas fa-forward-step"></i>
+                </button>
+                <button type="button" id="autoPlayToggle" class="control-pill active" aria-pressed="true" title="Toggle Auto-Play Next">
+                    <i class="fas fa-infinity text-rose-300"></i>
+                    <span class="text-[11px] font-semibold">Auto-Play: ON</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Compact Mobile-First Video Grid -->
+        <main class="video-grid grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5 mb-10" id="videoContainer">
             <!-- Videos dynamically loaded by script.js -->
         </main>
 
         <!-- Social Icons Footer -->
-        <footer class="flex flex-col items-center gap-6 pt-8 border-t border-emerald-500/10">
+        <footer class="flex flex-col items-center gap-6 pt-8 border-t border-purple-400/15">
             <div class="social-icons flex justify-center gap-4">
                 <a href="#" class="social-link" aria-label="YouTube"><i class="fab fa-youtube text-lg"></i></a>
                 <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f text-lg"></i></a>
                 <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram text-lg"></i></a>
                 <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter text-lg"></i></a>
             </div>
-            <p class="text-xs text-emerald-500/50">
-                &copy; 2026 Premium Video Gallery. Built with Glassmorphism & Tailwind CSS.
+            <p class="text-xs text-purple-300/50">
+                &copy; 2026 Liquid Purple Video Gallery. Built with Liquidmorphism &amp; Tailwind CSS.
             </p>
         </footer>
     </div>
 
+    <!-- YouTube IFrame Player API -->
+    <script src="https://www.youtube.com/iframe_api"></script>
     <!-- Core Scripts -->
     <script src="videos.js"></script>
     <script src="script.js"></script>

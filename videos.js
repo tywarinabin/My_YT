@@ -4,7 +4,7 @@
 const videoData = [
     {
         // Music Video
-        iframe: `<iframe src="https://www.youtube.com/embed/jh2LJVDtGIY" title="Namami Shamishan" frameborder="0" allowfullscreen></iframe>`,
+        iframe: `<iframe src="https://www.youtube.com/embed/poGHJgFwkgw" title="Namami Shamishan | Rudrashtakam | Bhakti Life" frameborder="0" allowfullscreen></iframe>`,
         category: "music"
     },
     {
@@ -91,7 +91,50 @@ const videoData = [
     {   iframe: `<iframe width="1018" height="572" src="https://www.youtube.com/embed/0_sZlZn8aLY" title="Timro Pratiksa - Shallum Lama [To Mini][Official Video]" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
         category: "music"
     },
-    <iframe width="1018" height="572" src="https://www.youtube.com/embed/0_sZlZn8aLY" title="Timro Pratiksa - Shallum Lama [To Mini][Official Video]" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    {
+        iframe: `<iframe width="853" height="480" src="https://www.youtube.com/embed/cCMSbph31PY" title="BATULO JUN Title Song | SD Yogi & Sanu Sunar" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "music"
+    },
+    {
+        iframe: `<iframe width="853" height="480" src="https://www.youtube.com/embed/aGAcUiGMNYA" title="Hawa Jhai Shital | Dhaago - Sambandha Ko | SD Yogi & Subani Moktan" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "music"
+    },
+    {
+        iframe: `<iframe width="853" height="480" src="https://www.youtube.com/embed/46Ie-GAR7ok" title="Mayalu - Swoopna Suman Ft. Dr. Trishala Gurung (Official MV)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "music"
+    },
+    {
+        iframe: `<iframe width="853" height="480" src="https://www.youtube.com/embed/DXStTwh9SSA" title="Phool [फूल] | Oonko Sweater [ऊनको स्वीटर] | Sujan Chapagain" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "music"
+    },
+    {
+        iframe: `<iframe width="853" height="480" src="https://www.youtube.com/embed/kJTgA-aBwZA" title="Jun Na Heri (Fulai Tipi) - Wangden Sherpa & Sushant Ghimire" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "music"
+    },
+    {
+        iframe: `<iframe width="853" height="480" src="https://www.youtube.com/embed/p7wDS1VV3n4" title="Rukum Maikot | Khusma | SD Yogi & Shanti Shree Pariyar" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "music"
+    },
+    {
+        iframe: `<iframe width="853" height="480" src="https://www.youtube.com/embed/BFZCUD7qL24" title="Phul Butte Sari (Female Version) - Milan Newar" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "music"
+    },
+    {
+        iframe: `<iframe width="853" height="480" src="https://www.youtube.com/embed/wAHg_eK9eW4" title="Timi Nacha Na - Wangden Sherpa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "music"
+    },
+    {
+        iframe: `<iframe width="853" height="480" src="https://www.youtube.com/embed/7SaM24Cjzj0" title="Kasari Bhanu - Swoopna Suman" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "music"
+    },
+    {
+        iframe: `<iframe width="853" height="480" src="https://www.youtube.com/embed/AS-TSTRRKgQ" title="Mayalu Mayalu - Subodh KC" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "music"
+    },
+    {
+        iframe: `<iframe width="853" height="480" src="https://www.youtube.com/embed/pj13aJJnsA4" title="Thakkhola Ko Tirai Ma" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "music"
+    },
     // Template Format
     {
         iframe: ``,
