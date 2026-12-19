@@ -135,6 +135,41 @@ const videoData = [
         iframe: `<iframe width="853" height="480" src="https://www.youtube.com/embed/pj13aJJnsA4" title="Thakkhola Ko Tirai Ma" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
         category: "music"
     },
+    {
+        // Bhajan Video - Krishna Ji
+        iframe: `<iframe width="853" height="480" src="https://www.youtube.com/embed/xVU2UDaFOfE" title="Radha Gori Gori (Lyrical Video) | Indresh Upadhyay | B Praak | Kripa Records" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "bhajan"
+    },
+    {
+        // Bhajan Video - Krishna Ji
+        iframe: `<iframe width="853" height="480" src="https://www.youtube.com/embed/rlLUjeZorq0" title="Achyutam Keshavam Krishna Damodaram | Alka Yagnik | Krishna Song for Peace | Full Audio" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "bhajan"
+    },
+    {
+        // Bhajan Video - Vishnu Ji
+        iframe: `<iframe width="853" height="480" src="https://www.youtube.com/embed/Im5TK-glA9M" title="Shantakaram Bhujagashayanam | Vishnu Mantra For Peace &amp; Protection | शान्ताकारं भुजगशयनं" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "bhajan"
+    },
+    {
+        // Bhajan Video - Shiv Ji
+        iframe: `<iframe width="853" height="480" src="https://www.youtube.com/embed/KRhcTPKdmrk" title="Shiv Tandav Stotram | Shankar Mahadevan" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "bhajan"
+    },
+    {
+        // Bhajan Video - Shiv Ji
+        iframe: `<iframe width="853" height="480" src="https://www.youtube.com/embed/gaJR15qWTDA" title="Mera Bhola Hai Bhandari | Hansraj Raghuwanshi | Suresh Verma | Official Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "bhajan"
+    },
+    {
+        // Bhajan Video - Ram Sita
+        iframe: `<iframe width="853" height="480" src="https://www.youtube.com/embed/tQXUtu-D6ts" title="Sita Ram Sita Ram Sita Ram Kahiye | Ravindra Jain" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "bhajan"
+    },
+    {
+        // Bhajan Video - Ram Sita
+        iframe: `<iframe width="853" height="480" src="https://www.youtube.com/embed/s4AfkYHqNY0" title="सीता सीता सीता सीता राम गाइये - भजन !! SITA SITA SITA SITA RAM GAYIYE !! Pujya Rajan Jee" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "bhajan"
+    },
     // Template Format
     {
         iframe: ``,
