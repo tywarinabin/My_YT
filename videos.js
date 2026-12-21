@@ -170,6 +170,10 @@ const videoData = [
         iframe: `<iframe width="853" height="480" src="https://www.youtube.com/embed/s4AfkYHqNY0" title="सीता सीता सीता सीता राम गाइये - भजन !! SITA SITA SITA SITA RAM GAYIYE !! Pujya Rajan Jee" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
         category: "bhajan"
     },
+    {
+        iframe: `<iframe width="853" height="480" src="https://www.youtube.com/embed/c1bLvzZYXjM" title="TIMRO AANKHA - Swoopna Suman (Official MV)" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`,
+        category: "music"
+    },
     // Template Format
     {
         iframe: ``,
